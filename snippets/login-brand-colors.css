@@ -1,0 +1,28 @@
+/**
+ * Login page brand colors
+ *
+ * Swaps the login button and link colors for the client's brand color.
+ *
+ * Suggested scope: CSS, context login.
+ * Part of agency-snippets-starter. License: GPL-2.0-or-later.
+ */
+
+:root {
+	--agst-brand: #2d6a4f;
+	--agst-brand-dark: #1b4332;
+}
+
+.login #wp-submit {
+	background: var(--agst-brand);
+	border-color: var(--agst-brand-dark);
+}
+
+.login #wp-submit:hover,
+.login #wp-submit:focus {
+	background: var(--agst-brand-dark);
+}
+
+.login #nav a,
+.login #backtoblog a {
+	color: var(--agst-brand-dark);
+}

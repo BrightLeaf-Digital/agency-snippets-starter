@@ -1,0 +1,539 @@
+{
+    "manifest_version": 1,
+    "collection": {
+        "name": "Agency Snippets Starter",
+        "slug": "agency-snippets-starter",
+        "version": "1.0.0",
+        "description": "30 common client-site snippets for agencies. Every snippet arrives inactive; turn on what each client needs."
+    },
+    "snippets": [
+        {
+            "id": "disable-xmlrpc",
+            "name": "Disable XML-RPC",
+            "description": "Turns off XML-RPC, which most client sites never use and which is a common brute-force target.",
+            "type": "php",
+            "file": "snippets/disable-xmlrpc.php",
+            "version": "1.0.0",
+            "hash": "sha256:5e0160df79a7968411d443aaea187ebf1d7877f4901cb15fac1cd97a81473ef7",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "hide-wp-version",
+            "name": "Hide the WordPress version",
+            "description": "Removes the generator meta tag and the version from RSS feeds.",
+            "type": "php",
+            "file": "snippets/hide-wp-version.php",
+            "version": "1.0.0",
+            "hash": "sha256:b11fedfd4f3d38ae31623603394be9c65e5676e99b70ac3441593002f3da2b91",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "disable-comments",
+            "name": "Disable comments site-wide",
+            "description": "Closes comments and pings everywhere, hides existing comments, and removes the Comments menu.",
+            "type": "php",
+            "file": "snippets/disable-comments.php",
+            "version": "1.0.0",
+            "hash": "sha256:83d532b6869386671a806e509e3d8b2cec8e590540af08bac25eab9db339f9dd",
+            "tags": [
+                "cleanup"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "disable-emojis",
+            "name": "Disable the emoji script",
+            "description": "Stops WordPress loading its emoji detection script and styles on every page.",
+            "type": "php",
+            "file": "snippets/disable-emojis.php",
+            "version": "1.0.0",
+            "hash": "sha256:ab81196395921a3fb2f2c585c5aef28080c1c456d786c7a64497ffb5554fd6cf",
+            "tags": [
+                "performance"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "limit-post-revisions",
+            "name": "Keep 10 revisions per post",
+            "description": "Caps stored revisions so the posts table does not grow without limit.",
+            "type": "php",
+            "file": "snippets/limit-post-revisions.php",
+            "version": "1.0.0",
+            "hash": "sha256:51fef9b0ee7ac0ce794f3f7289caf4128d2f9e0d337ae053cf3dc862284b23ea",
+            "tags": [
+                "performance"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "login-logo-link",
+            "name": "Login logo links to the site",
+            "description": "Points the login screen logo at the client site instead of wordpress.org and uses the site name as its text.",
+            "type": "php",
+            "file": "snippets/login-logo-link.php",
+            "version": "1.0.0",
+            "hash": "sha256:6a8dd76579297468892a26f0c330cfadc57ab61f0902d8a6a83e91904ee74ceb",
+            "tags": [
+                "branding"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "login"
+            }
+        },
+        {
+            "id": "generic-login-errors",
+            "name": "Generic login error message",
+            "description": "Shows one message for a wrong username or a wrong password, so the login form does not confirm which usernames exist.",
+            "type": "php",
+            "file": "snippets/generic-login-errors.php",
+            "version": "1.0.0",
+            "hash": "sha256:4988aec7c1348d512e4022e04dbd4f1047799418b6c133168a684564d91a1e49",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "login"
+            }
+        },
+        {
+            "id": "admin-footer-credit",
+            "name": "Agency credit in the admin footer",
+            "description": "Replaces the admin footer text with a support line for the client.",
+            "type": "php",
+            "file": "snippets/admin-footer-credit.php",
+            "version": "1.0.0",
+            "hash": "sha256:98ea40854c9694aa0e4cd7298430c54d3b42dfe556e06903a8512690ce1d4c2a",
+            "tags": [
+                "branding",
+                "admin"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "admin"
+            }
+        },
+        {
+            "id": "hide-admin-bar-non-admins",
+            "name": "Hide the toolbar for non-admins",
+            "description": "Hides the front-end toolbar for anyone who cannot manage options.",
+            "type": "php",
+            "file": "snippets/hide-admin-bar-non-admins.php",
+            "version": "1.0.0",
+            "hash": "sha256:72a41b44e890d38135593807d6c9f3d63a877179f2b5b483c8aa1fdea7fa1471",
+            "tags": [
+                "admin"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "redirect-subscribers-from-admin",
+            "name": "Keep subscribers out of wp-admin",
+            "description": "Sends users without the edit_posts capability to the home page when they open wp-admin. AJAX and admin-post requests still work.",
+            "type": "php",
+            "file": "snippets/redirect-subscribers-from-admin.php",
+            "version": "1.0.0",
+            "hash": "sha256:9e4d7f7673e5ce256a47b12f4af9579ffde70447663d125e0075dd2bb57100ab",
+            "tags": [
+                "admin",
+                "membership"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": [
+                    "admin"
+                ]
+            }
+        },
+        {
+            "id": "disable-theme-plugin-editor",
+            "name": "Disable the theme and plugin file editors",
+            "description": "Removes the edit_themes and edit_plugins capabilities, which hides the theme and plugin file editors without touching wp-config.php. Unlike DISALLOW_FILE_EDIT it leaves edit_files alone.",
+            "type": "php",
+            "file": "snippets/disable-theme-plugin-editor.php",
+            "version": "1.0.0",
+            "hash": "sha256:36cc94507ea50db13d1061ae631d73e77d0a8fca7e63342cabeee89527f0f44b",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "clean-dashboard-widgets",
+            "name": "Tidy the dashboard",
+            "description": "Removes the WordPress Events and News, Quick Draft and Welcome panels that clients do not use.",
+            "type": "php",
+            "file": "snippets/clean-dashboard-widgets.php",
+            "version": "1.0.0",
+            "hash": "sha256:410df522df97794fe9acf9e3f378bdcf7ebc7270778223a0bc57f1a334791e37",
+            "tags": [
+                "admin",
+                "cleanup"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "admin"
+            }
+        },
+        {
+            "id": "client-support-dashboard-widget",
+            "name": "Support widget on the dashboard",
+            "description": "Adds a dashboard box telling the client how to reach you.",
+            "type": "php",
+            "file": "snippets/client-support-dashboard-widget.php",
+            "version": "1.0.0",
+            "hash": "sha256:09811fc5ad7e46c34110df6277f5c68029e42ff0b0dd797b20a8cd7ab2af724e",
+            "tags": [
+                "admin",
+                "branding"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "admin"
+            }
+        },
+        {
+            "id": "noindex-non-production",
+            "name": "Keep staging out of search",
+            "description": "Adds noindex, nofollow on any environment that is not production (wp_get_environment_type()).",
+            "type": "php",
+            "file": "snippets/noindex-non-production.php",
+            "version": "1.0.0",
+            "hash": "sha256:07f0ff6ae4922da19a328a88e1db213eccbf5a27041325c6ba66144e724f0529",
+            "tags": [
+                "seo",
+                "staging"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "environment-admin-bar-badge",
+            "name": "Show the environment in the toolbar",
+            "description": "Adds a toolbar label such as STAGING when the site is not production, so nobody edits the wrong copy.",
+            "type": "php",
+            "file": "snippets/environment-admin-bar-badge.php",
+            "version": "1.0.0",
+            "hash": "sha256:05d22c7ed91e3ea4e1047c474d8b2eedd075bfb1f9330040f57f4918ad6497be",
+            "tags": [
+                "staging",
+                "admin"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "disable-author-archives",
+            "name": "Disable author archives",
+            "description": "Redirects author archive pages to the home page on single-author client sites, which also stops ?author=1 from revealing usernames.",
+            "type": "php",
+            "file": "snippets/disable-author-archives.php",
+            "version": "1.0.0",
+            "hash": "sha256:5c06517373332d5d18e3d2517bbed599e2a3b2d32ae19cf80f1de48a9e5e8f60",
+            "tags": [
+                "security",
+                "seo"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": [
+                    "frontend"
+                ]
+            }
+        },
+        {
+            "id": "hide-users-rest-endpoint",
+            "name": "Hide the users REST endpoint from visitors",
+            "description": "Removes /wp/v2/users for logged-out requests so usernames are not listed publicly. Logged-in editors (and the block editor) keep it.",
+            "type": "php",
+            "file": "snippets/hide-users-rest-endpoint.php",
+            "version": "1.0.0",
+            "hash": "sha256:d90876e1f8bfc493018b032dc7db9a34e16c74329504aedcc8fb5687c542e153",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "excerpt-length",
+            "name": "Shorter excerpts",
+            "description": "Sets automatic excerpts to 30 words and ends them with an ellipsis instead of [...].",
+            "type": "php",
+            "file": "snippets/excerpt-length.php",
+            "version": "1.0.0",
+            "hash": "sha256:884e1e88c61a65c47b01c4d9704d896e7ad08eede2388be9f551a5fdadc6d7b9",
+            "tags": [
+                "content"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "gf-confirmation-anchor",
+            "name": "Gravity Forms: scroll to the confirmation",
+            "description": "Scrolls the page to the confirmation message after a submission, which helps on long pages.",
+            "type": "php",
+            "file": "snippets/gf-confirmation-anchor.php",
+            "version": "1.0.0",
+            "hash": "sha256:3410295fe0117e7082ab64461aae15bc3eb7ac636ffb099e8756575f3165fbdc",
+            "tags": [
+                "gravity-forms"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "gf-field-label-visibility",
+            "name": "Gravity Forms: label visibility setting",
+            "description": "Turns on the Field Label Visibility option in the form editor so labels can be hidden per field.",
+            "type": "php",
+            "file": "snippets/gf-field-label-visibility.php",
+            "version": "1.0.0",
+            "hash": "sha256:f0f59470250ba930ea8b425c4ebcf7c8f76cf571fdaf261ad496d8e997422caa",
+            "tags": [
+                "gravity-forms"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "admin"
+            }
+        },
+        {
+            "id": "gf-disable-view-counter",
+            "name": "Gravity Forms: stop counting form views",
+            "description": "Stops Gravity Forms writing a database row for every form view on busy sites.",
+            "type": "php",
+            "file": "snippets/gf-disable-view-counter.php",
+            "version": "1.0.0",
+            "hash": "sha256:2d245749071a581c82f2c177b734a94a758ac96daf5fa54a2735505d8e22624a",
+            "tags": [
+                "gravity-forms",
+                "performance"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "disable-self-pingbacks",
+            "name": "No self-pingbacks",
+            "description": "Stops the site sending pingbacks to its own posts when you link between them.",
+            "type": "php",
+            "file": "snippets/disable-self-pingbacks.php",
+            "version": "1.0.0",
+            "hash": "sha256:e65d2da44bfc393bfb917accc162f1d478c5a24c745bfd546c588bc2aa4b2b40",
+            "tags": [
+                "cleanup"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "heartbeat-60s",
+            "name": "Slow the Heartbeat API",
+            "description": "Sets the Heartbeat interval to 60 seconds to cut admin-ajax requests on shared hosting.",
+            "type": "php",
+            "file": "snippets/heartbeat-60s.php",
+            "version": "1.0.0",
+            "hash": "sha256:14cf076a0efb58cd26e14fad59b7f38f289e5cb9d1d8f5e89d9df5943e218f67",
+            "tags": [
+                "performance"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "app-passwords-admins-only",
+            "name": "Application passwords for admins only",
+            "description": "Lets only administrators create application passwords.",
+            "type": "php",
+            "file": "snippets/app-passwords-admins-only.php",
+            "version": "1.0.0",
+            "hash": "sha256:58343e63133c90af208ca19a342de3e0c95361d1f0abd98f8dce7fe787fa2cb2",
+            "tags": [
+                "security"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "lowercase-upload-filenames",
+            "name": "Lowercase upload file names",
+            "description": "Lowercases file names on upload so links do not break on case-sensitive servers.",
+            "type": "php",
+            "file": "snippets/lowercase-upload-filenames.php",
+            "version": "1.0.0",
+            "hash": "sha256:9e15e4dd5df0c06e6dcc8a76b6778979f150452b9117951daaa6bd3921ade598",
+            "tags": [
+                "media"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "page-slug-body-class",
+            "name": "Page slug body class",
+            "description": "Adds page-{slug} to the body classes on pages so you can style one page without its ID.",
+            "type": "php",
+            "file": "snippets/page-slug-body-class.php",
+            "version": "1.0.0",
+            "hash": "sha256:41c9280ac9b0eefc48b5b222a2d52428b398995576a533206a435549a454987f",
+            "tags": [
+                "theme"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": [
+                    "frontend"
+                ]
+            }
+        },
+        {
+            "id": "maintenance-mode",
+            "name": "Maintenance mode for visitors",
+            "description": "Shows a 503 maintenance page to logged-out visitors while you work. Logged-in users see the site.",
+            "type": "php",
+            "file": "snippets/maintenance-mode.php",
+            "version": "1.0.0",
+            "hash": "sha256:1813e010957b7c15795970453e74a2d4cd723c7e1251b68450cd5a367aae57b2",
+            "tags": [
+                "maintenance"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": [
+                    "frontend"
+                ]
+            }
+        },
+        {
+            "id": "current-year-shortcode",
+            "name": "Current year shortcode",
+            "description": "Adds [current_year] for footer copyright lines.",
+            "type": "php",
+            "file": "snippets/current-year-shortcode.php",
+            "version": "1.0.0",
+            "hash": "sha256:bb8b8aaf2c56caf9b140e0a0a1ac9ef13870e68f227a973ad3ad32fa7cf8c8cb",
+            "tags": [
+                "shortcode",
+                "theme"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "disable-auto-update-emails",
+            "name": "Quiet auto-update emails",
+            "description": "Stops the success emails for plugin and theme auto-updates. Failure emails still go out.",
+            "type": "php",
+            "file": "snippets/disable-auto-update-emails.php",
+            "version": "1.0.0",
+            "hash": "sha256:8b57e440e61a62753371e53960c3bce1f9a11fe7b7e933115c502b31a3072205",
+            "tags": [
+                "maintenance",
+                "admin"
+            ],
+            "scope": {
+                "hook": "init",
+                "priority": 10,
+                "context": "everywhere"
+            }
+        },
+        {
+            "id": "login-brand-colors",
+            "name": "Login page brand colors",
+            "description": "Swaps the login button and link colors for the client's brand color.",
+            "type": "css",
+            "file": "snippets/login-brand-colors.css",
+            "version": "1.0.0",
+            "hash": "sha256:ddef876e667d29ec76aeabda1f033a66a021b9c14dac02dfe130dd2c384d3509",
+            "tags": [
+                "branding"
+            ],
+            "scope": {
+                "context": "login",
+                "targeting": "all",
+                "media": "all"
+            }
+        }
+    ]
+}
